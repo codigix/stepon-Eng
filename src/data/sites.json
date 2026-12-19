@@ -1,0 +1,26 @@
+[
+  {
+    "id": "S1",
+    "name": "Pune Plant - Chakan",
+    "lat": 18.7603,
+    "lng": 73.8627,
+    "radius": 20,
+    "mode": "In-house"
+  },
+  {
+    "id": "S2",
+    "name": "Mumbai Site - Taloja",
+    "lat": 19.0728,
+    "lng": 73.1171,
+    "radius": 20,
+    "mode": "Onsite"
+  },
+  {
+    "id": "S3",
+    "name": "Head Office - Pimpri",
+    "lat": 18.6279,
+    "lng": 73.8009,
+    "radius": 20,
+    "mode": "In-house"
+  }
+]

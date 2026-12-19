@@ -1,0 +1,170 @@
+[
+  {
+    "id": "TX1",
+    "itemId": "MI001",
+    "type": "GRN",
+    "ref": "GRN-1000",
+    "date": "2026-12-01"
+  },
+  {
+    "id": "TX2",
+    "itemId": "MI002",
+    "type": "Material Issue",
+    "ref": "ISS-0001",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "TX3",
+    "itemId": "MI003",
+    "type": "GRN",
+    "ref": "GRN-1002",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "TX4",
+    "itemId": "MI004",
+    "type": "Material Issue",
+    "ref": "ISS-0003",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "TX5",
+    "itemId": "MI007",
+    "type": "GRN",
+    "ref": "GRN-1004",
+    "date": "2026-12-05"
+  },
+  {
+    "id": "TX6",
+    "itemId": "MI008",
+    "type": "Material Issue",
+    "ref": "ISS-0005",
+    "date": "2026-12-06"
+  },
+  {
+    "id": "TX7",
+    "itemId": "MI013",
+    "type": "GRN",
+    "ref": "GRN-1006",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "TX8",
+    "itemId": "MI016",
+    "type": "Material Issue",
+    "ref": "ISS-0007",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "TXDPM71W",
+    "itemId": "MI001",
+    "type": "GRN",
+    "ref": "GRN-0001",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "TXNVPEIS",
+    "itemId": "MI002",
+    "type": "GRN",
+    "ref": "GRN-0001",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "TXQ7RAL2",
+    "itemId": "MI003",
+    "type": "GRN",
+    "ref": "GRN-0002",
+    "date": "2026-12-05"
+  },
+  {
+    "id": "TXVCXDBE",
+    "itemId": "MI009",
+    "type": "GRN",
+    "ref": "GRN-0003",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "TXE7VKB9",
+    "itemId": "MI007",
+    "type": "GRN",
+    "ref": "GRN-0004",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "TXCHB2UQ",
+    "itemId": "MI013",
+    "type": "GRN",
+    "ref": "GRN-0005",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "TXKJSBZE",
+    "itemId": "MI001",
+    "type": "Material Issue",
+    "ref": "MIS-0001",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "TX19JKNX",
+    "itemId": "MI002",
+    "type": "Material Issue",
+    "ref": "MIS-0001",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "TXZ604W0",
+    "itemId": "MI013",
+    "type": "Material Issue",
+    "ref": "MIS-0002",
+    "date": "2026-12-12"
+  },
+  {
+    "id": "TXZY9FFM",
+    "itemId": "MI015",
+    "type": "Material Issue",
+    "ref": "MIS-0002",
+    "date": "2026-12-12"
+  },
+  {
+    "id": "TXTP499S",
+    "itemId": "MI001",
+    "type": "Wastage",
+    "ref": "WST-0001",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "TXGFTI85",
+    "itemId": "MI001",
+    "type": "Material Return",
+    "ref": "RET-0001",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "TXLEWSPW",
+    "itemId": "MI015",
+    "type": "Material Return",
+    "ref": "RET-0002",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "TXHINS4M",
+    "itemId": "MI013",
+    "type": "Wastage",
+    "ref": "WST-0002",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "TX529KRS",
+    "itemId": "MI007",
+    "type": "Stock Transfer",
+    "ref": "TRF-0001",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "TX2NBJDE",
+    "itemId": "MI007",
+    "type": "Stock Adjustment",
+    "ref": "ADJ-0001",
+    "date": "2026-12-16"
+  }
+]

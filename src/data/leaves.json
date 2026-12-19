@@ -1,0 +1,79 @@
+[
+  {
+    "id": "L1",
+    "empId": "E04",
+    "type": "Casual Leave",
+    "from": "2026-11-10",
+    "to": "2026-11-11",
+    "days": 2,
+    "reason": "Family function",
+    "status": "Approved",
+    "applied": "2026-11-05"
+  },
+  {
+    "id": "L2",
+    "empId": "E05",
+    "type": "Sick Leave",
+    "from": "2026-11-18",
+    "to": "2026-11-19",
+    "days": 2,
+    "reason": "Viral fever",
+    "status": "Approved",
+    "applied": "2026-11-18"
+  },
+  {
+    "id": "L3",
+    "empId": "E06",
+    "type": "Leave Without Pay",
+    "from": "2026-11-24",
+    "to": "2026-11-26",
+    "days": 3,
+    "reason": "Native place visit",
+    "status": "Approved",
+    "applied": "2026-11-15"
+  },
+  {
+    "id": "L4",
+    "empId": "E07",
+    "type": "Earned Leave",
+    "from": "2026-12-21",
+    "to": "2026-12-24",
+    "days": 4,
+    "reason": "Year-end vacation",
+    "status": "Pending",
+    "applied": "2026-12-12"
+  },
+  {
+    "id": "L5",
+    "empId": "E10",
+    "type": "Casual Leave",
+    "from": "2026-12-14",
+    "to": "2026-12-14",
+    "days": 1,
+    "reason": "Personal work",
+    "status": "Approved",
+    "applied": "2026-12-10"
+  },
+  {
+    "id": "L6",
+    "empId": "E09",
+    "type": "Sick Leave",
+    "from": "2026-12-17",
+    "to": "2026-12-18",
+    "days": 2,
+    "reason": "Dental treatment",
+    "status": "Pending",
+    "applied": "2026-12-16"
+  },
+  {
+    "id": "L7",
+    "empId": "E08",
+    "type": "Casual Leave",
+    "from": "2026-11-03",
+    "to": "2026-11-03",
+    "days": 1,
+    "reason": "Bank work",
+    "status": "Rejected",
+    "applied": "2026-11-01"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "SP1",
+    "itemId": "MI001",
+    "attrId": "AT002",
+    "value": "Clear / Pale Yellow"
+  },
+  {
+    "id": "SP2",
+    "itemId": "MI001",
+    "attrId": "AT003",
+    "value": "1.12"
+  },
+  {
+    "id": "SP3",
+    "itemId": "MI001",
+    "attrId": "AT004",
+    "value": "12000"
+  },
+  {
+    "id": "SP4",
+    "itemId": "MI001",
+    "attrId": "AT007",
+    "value": "100 : 25"
+  },
+  {
+    "id": "SP5",
+    "itemId": "MI001",
+    "attrId": "AT008",
+    "value": "40"
+  },
+  {
+    "id": "SP6",
+    "itemId": "MI001",
+    "attrId": "AT009",
+    "value": "24"
+  },
+  {
+    "id": "SP7",
+    "itemId": "MI001",
+    "attrId": "AT010",
+    "value": "12"
+  },
+  {
+    "id": "SP8",
+    "itemId": "MI001",
+    "attrId": "AT017",
+    "value": "Bisphenol-A"
+  },
+  {
+    "id": "SP9",
+    "itemId": "MI001",
+    "attrId": "AT020",
+    "value": "0.5"
+  },
+  {
+    "id": "SP10",
+    "itemId": "MI001",
+    "attrId": "AT023",
+    "value": "3"
+  },
+  {
+    "id": "SP11",
+    "itemId": "MI002",
+    "attrId": "AT002",
+    "value": "Amber"
+  },
+  {
+    "id": "SP12",
+    "itemId": "MI002",
+    "attrId": "AT003",
+    "value": "1.02"
+  },
+  {
+    "id": "SP13",
+    "itemId": "MI002",
+    "attrId": "AT007",
+    "value": "100 : 25"
+  },
+  {
+    "id": "SP14",
+    "itemId": "MI002",
+    "attrId": "AT018",
+    "value": "Polyamine adduct"
+  },
+  {
+    "id": "SP15",
+    "itemId": "MI008",
+    "attrId": "AT002",
+    "value": "Grey"
+  },
+  {
+    "id": "SP16",
+    "itemId": "MI008",
+    "attrId": "AT005",
+    "value": "0.18"
+  },
+  {
+    "id": "SP17",
+    "itemId": "MI008",
+    "attrId": "AT008",
+    "value": "45"
+  },
+  {
+    "id": "SP18",
+    "itemId": "MI008",
+    "attrId": "AT017",
+    "value": "Epoxy"
+  },
+  {
+    "id": "SP19",
+    "itemId": "MI008",
+    "attrId": "AT019",
+    "value": "4 : 1"
+  },
+  {
+    "id": "SP20",
+    "itemId": "MI009",
+    "attrId": "AT035",
+    "value": "10^4 - 10^6"
+  },
+  {
+    "id": "SP21",
+    "itemId": "MI009",
+    "attrId": "AT036",
+    "value": "< 10^6"
+  },
+  {
+    "id": "SP22",
+    "itemId": "MI009",
+    "attrId": "AT038",
+    "value": "IEC 61340-5-1"
+  },
+  {
+    "id": "SP23",
+    "itemId": "MI015",
+    "attrId": "AT002",
+    "value": "Safety Yellow"
+  },
+  {
+    "id": "SP24",
+    "itemId": "MI015",
+    "attrId": "AT056",
+    "value": "30"
+  },
+  {
+    "id": "SP25",
+    "itemId": "MI015",
+    "attrId": "AT055",
+    "value": "100"
+  },
+  {
+    "id": "SP26",
+    "itemId": "MI015",
+    "attrId": "AT054",
+    "value": "RAL 1003"
+  },
+  {
+    "id": "SP27",
+    "itemId": "MI013",
+    "attrId": "AT048",
+    "value": "PU"
+  },
+  {
+    "id": "SP28",
+    "itemId": "MI013",
+    "attrId": "AT049",
+    "value": "10"
+  },
+  {
+    "id": "SP29",
+    "itemId": "MI013",
+    "attrId": "AT050",
+    "value": "8"
+  },
+  {
+    "id": "SP30",
+    "itemId": "MI013",
+    "attrId": "AT051",
+    "value": "±25"
+  }
+]

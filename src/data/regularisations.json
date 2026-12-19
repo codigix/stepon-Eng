@@ -1,0 +1,39 @@
+[
+  {
+    "id": "R1",
+    "empId": "E05",
+    "date": "2026-12-16",
+    "type": "Out of geo-fence",
+    "siteId": "S2",
+    "inTime": "09:05",
+    "outTime": "17:40",
+    "reason": "Material unloading at gate 2, outside 20 m fence",
+    "status": "Pending",
+    "applied": "2026-12-17"
+  },
+  {
+    "id": "R2",
+    "empId": "E10",
+    "date": "2026-12-11",
+    "type": "Forgot to punch out",
+    "siteId": "S2",
+    "inTime": "",
+    "outTime": "18:10",
+    "reason": "Phone battery died",
+    "status": "Approved",
+    "applied": "2026-12-12",
+    "decidedBy": "Amit Deshmukh"
+  },
+  {
+    "id": "R3",
+    "empId": "E04",
+    "date": "2026-12-15",
+    "type": "On duty / client visit",
+    "siteId": "S1",
+    "inTime": "10:00",
+    "outTime": "16:00",
+    "reason": "Vendor visit at Bhosari for hydraulic parts",
+    "status": "Pending",
+    "applied": "2026-12-16"
+  }
+]

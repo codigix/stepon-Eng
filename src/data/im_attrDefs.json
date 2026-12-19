@@ -1,0 +1,680 @@
+[
+  {
+    "id": "AT001",
+    "name": "Material Grade",
+    "scope": "common",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT002",
+    "name": "Colour / Shade",
+    "scope": "common",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT003",
+    "name": "Density / Specific Gravity",
+    "scope": "common",
+    "type": "number",
+    "unit": "g/cc",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT004",
+    "name": "Viscosity",
+    "scope": "common",
+    "type": "number",
+    "unit": "cP",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT005",
+    "name": "Coverage Rate",
+    "scope": "common",
+    "type": "number",
+    "unit": "m²/kg",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT006",
+    "name": "Application Thickness",
+    "scope": "common",
+    "type": "number",
+    "unit": "mm",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT007",
+    "name": "Mixing Ratio",
+    "scope": "common",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT008",
+    "name": "Pot Life",
+    "scope": "common",
+    "type": "number",
+    "unit": "min",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT009",
+    "name": "Curing Time",
+    "scope": "common",
+    "type": "number",
+    "unit": "hrs",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT010",
+    "name": "Shelf Life",
+    "scope": "common",
+    "type": "number",
+    "unit": "months",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT011",
+    "name": "Storage Temperature",
+    "scope": "common",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT012",
+    "name": "VOC Content",
+    "scope": "common",
+    "type": "number",
+    "unit": "g/L",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT013",
+    "name": "Flash Point",
+    "scope": "common",
+    "type": "number",
+    "unit": "°C",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT014",
+    "name": "Chemical Resistance",
+    "scope": "common",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT015",
+    "name": "Technical Standard",
+    "scope": "common",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT016",
+    "name": "Manufacturer Specification",
+    "scope": "common",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT017",
+    "name": "Resin Type",
+    "scope": "SV01",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT018",
+    "name": "Hardener Type",
+    "scope": "SV01",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT019",
+    "name": "Mixing Ratio (Epoxy)",
+    "scope": "SV01",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT020",
+    "name": "Coverage (Epoxy)",
+    "scope": "SV01",
+    "type": "number",
+    "unit": "m²/kg",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT021",
+    "name": "Pot Life (Epoxy)",
+    "scope": "SV01",
+    "type": "number",
+    "unit": "min",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT022",
+    "name": "Curing Time (Epoxy)",
+    "scope": "SV01",
+    "type": "number",
+    "unit": "hrs",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT023",
+    "name": "Thickness (Epoxy)",
+    "scope": "SV01",
+    "type": "number",
+    "unit": "mm",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT024",
+    "name": "PU Type",
+    "scope": "SV09",
+    "type": "select",
+    "unit": "",
+    "options": [
+      "Aliphatic",
+      "Aromatic"
+    ],
+    "active": true
+  },
+  {
+    "id": "AT025",
+    "name": "Flexibility",
+    "scope": "SV09",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT026",
+    "name": "Mixing Ratio (PU)",
+    "scope": "SV09",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT027",
+    "name": "Shore Hardness",
+    "scope": "SV09",
+    "type": "number",
+    "unit": "Shore D",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT028",
+    "name": "Thickness (PU)",
+    "scope": "SV09",
+    "type": "number",
+    "unit": "mm",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT029",
+    "name": "Curing Time (PU)",
+    "scope": "SV09",
+    "type": "number",
+    "unit": "hrs",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT030",
+    "name": "Binder Type",
+    "scope": "SV10",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT031",
+    "name": "Aggregate Size",
+    "scope": "SV10",
+    "type": "text",
+    "unit": "mm",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT032",
+    "name": "Thermal Resistance",
+    "scope": "SV10",
+    "type": "number",
+    "unit": "°C",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT033",
+    "name": "Chemical Resistance (PU Concrete)",
+    "scope": "SV10",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT034",
+    "name": "Thickness (PU Concrete)",
+    "scope": "SV10",
+    "type": "number",
+    "unit": "mm",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT035",
+    "name": "Surface Resistance",
+    "scope": "SV11",
+    "type": "text",
+    "unit": "Ω",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT036",
+    "name": "Electrical Resistance",
+    "scope": "SV11",
+    "type": "text",
+    "unit": "Ω",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT037",
+    "name": "Conductivity",
+    "scope": "SV11",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT038",
+    "name": "Grounding Specification",
+    "scope": "SV11",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT039",
+    "name": "Tile Length",
+    "scope": "SV05",
+    "type": "number",
+    "unit": "mm",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT040",
+    "name": "Tile Width",
+    "scope": "SV05",
+    "type": "number",
+    "unit": "mm",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT041",
+    "name": "Tile Thickness",
+    "scope": "SV05",
+    "type": "number",
+    "unit": "mm",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT042",
+    "name": "Load Rating",
+    "scope": "SV05",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT043",
+    "name": "Chemical Resistance (Tile)",
+    "scope": "SV05",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT044",
+    "name": "Densifier Type",
+    "scope": "SV06",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT045",
+    "name": "Grinding Grit",
+    "scope": "SV06",
+    "type": "number",
+    "unit": "grit",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT046",
+    "name": "Surface Hardness",
+    "scope": "SV06",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT047",
+    "name": "Gloss Level",
+    "scope": "SV06",
+    "type": "number",
+    "unit": "GU",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT048",
+    "name": "Sealant Type",
+    "scope": "SV07",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT049",
+    "name": "Joint Width",
+    "scope": "SV07",
+    "type": "number",
+    "unit": "mm",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT050",
+    "name": "Joint Depth",
+    "scope": "SV07",
+    "type": "number",
+    "unit": "mm",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT051",
+    "name": "Movement Capability",
+    "scope": "SV07",
+    "type": "text",
+    "unit": "%",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT052",
+    "name": "Cure Time",
+    "scope": "SV07",
+    "type": "number",
+    "unit": "hrs",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT053",
+    "name": "Paint Type",
+    "scope": "SV08",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT054",
+    "name": "Colour Code",
+    "scope": "SV08",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT055",
+    "name": "Line Width",
+    "scope": "SV08",
+    "type": "number",
+    "unit": "mm",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT056",
+    "name": "Drying Time",
+    "scope": "SV08",
+    "type": "number",
+    "unit": "min",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT057",
+    "name": "Reflectivity",
+    "scope": "SV08",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT058",
+    "name": "Membrane Thickness",
+    "scope": "SV13",
+    "type": "number",
+    "unit": "mm",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT059",
+    "name": "Elongation",
+    "scope": "SV13",
+    "type": "number",
+    "unit": "%",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT060",
+    "name": "Adhesion",
+    "scope": "SV13",
+    "type": "number",
+    "unit": "MPa",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT061",
+    "name": "Water Resistance",
+    "scope": "SV13",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT062",
+    "name": "Coating Type",
+    "scope": "SV02",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT063",
+    "name": "Corrosion Resistance",
+    "scope": "SV02",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT064",
+    "name": "Dry Film Thickness",
+    "scope": "SV02",
+    "type": "number",
+    "unit": "µm",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT065",
+    "name": "Wet Film Thickness",
+    "scope": "SV02",
+    "type": "number",
+    "unit": "µm",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT066",
+    "name": "Adhesion (Coating)",
+    "scope": "SV02",
+    "type": "number",
+    "unit": "MPa",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT067",
+    "name": "Surface Preparation",
+    "scope": "SV02",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT068",
+    "name": "Customer Specification",
+    "scope": "SV15",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT069",
+    "name": "Formulation Reference",
+    "scope": "SV15",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT070",
+    "name": "Revision Number",
+    "scope": "SV15",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT071",
+    "name": "Approval Reference",
+    "scope": "SV15",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT072",
+    "name": "Flake Size",
+    "scope": "SV16",
+    "type": "text",
+    "unit": "mm",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT073",
+    "name": "Colour (Decorative)",
+    "scope": "SV16",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT074",
+    "name": "Finish",
+    "scope": "SV16",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  },
+  {
+    "id": "AT075",
+    "name": "Clear Coat Specification",
+    "scope": "SV16",
+    "type": "text",
+    "unit": "",
+    "options": [],
+    "active": true
+  }
+]

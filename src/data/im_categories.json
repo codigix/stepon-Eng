@@ -1,0 +1,142 @@
+[
+  {
+    "id": "C01",
+    "name": "Chemicals",
+    "expiryRequired": true,
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "C02",
+    "name": "Resin",
+    "expiryRequired": true,
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "C03",
+    "name": "Hardener",
+    "expiryRequired": true,
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "C04",
+    "name": "Primer",
+    "expiryRequired": true,
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "C05",
+    "name": "Coating",
+    "expiryRequired": true,
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "C06",
+    "name": "Paint",
+    "expiryRequired": true,
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "C07",
+    "name": "Aggregate",
+    "expiryRequired": false,
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "C08",
+    "name": "Powder",
+    "expiryRequired": false,
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "C09",
+    "name": "Additives",
+    "expiryRequired": true,
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "C10",
+    "name": "Sealants",
+    "expiryRequired": true,
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "C11",
+    "name": "Adhesives",
+    "expiryRequired": true,
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "C12",
+    "name": "Tiles",
+    "expiryRequired": false,
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "C13",
+    "name": "Waterproofing Materials",
+    "expiryRequired": true,
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "C14",
+    "name": "Abrasives",
+    "expiryRequired": false,
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "C15",
+    "name": "Tools",
+    "expiryRequired": false,
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "C16",
+    "name": "Equipment",
+    "expiryRequired": false,
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "C17",
+    "name": "Spare Parts",
+    "expiryRequired": false,
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "C18",
+    "name": "Packaging Materials",
+    "expiryRequired": false,
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "C19",
+    "name": "Safety Materials",
+    "expiryRequired": false,
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "C20",
+    "name": "Other",
+    "expiryRequired": false,
+    "description": "",
+    "active": true
+  }
+]

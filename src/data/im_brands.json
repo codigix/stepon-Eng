@@ -1,0 +1,52 @@
+[
+  {
+    "id": "B01",
+    "name": "Sika",
+    "active": true
+  },
+  {
+    "id": "B02",
+    "name": "Fosroc",
+    "active": true
+  },
+  {
+    "id": "B03",
+    "name": "BASF",
+    "active": true
+  },
+  {
+    "id": "B04",
+    "name": "Asian Paints",
+    "active": true
+  },
+  {
+    "id": "B05",
+    "name": "Berger",
+    "active": true
+  },
+  {
+    "id": "B06",
+    "name": "Jotun",
+    "active": true
+  },
+  {
+    "id": "B07",
+    "name": "Pidilite",
+    "active": true
+  },
+  {
+    "id": "B08",
+    "name": "3M",
+    "active": true
+  },
+  {
+    "id": "B09",
+    "name": "Husqvarna",
+    "active": true
+  },
+  {
+    "id": "B10",
+    "name": "StepOn Own Brand",
+    "active": true
+  }
+]

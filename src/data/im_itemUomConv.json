@@ -1,0 +1,128 @@
+[
+  {
+    "id": "UC1",
+    "itemId": "MI001",
+    "uom": "DRUM",
+    "factor": 200
+  },
+  {
+    "id": "UC2",
+    "itemId": "MI002",
+    "uom": "DRUM",
+    "factor": 200
+  },
+  {
+    "id": "UC3",
+    "itemId": "MI003",
+    "uom": "DRUM",
+    "factor": 200
+  },
+  {
+    "id": "UC4",
+    "itemId": "MI004",
+    "uom": "DRUM",
+    "factor": 200
+  },
+  {
+    "id": "UC5",
+    "itemId": "MI005",
+    "uom": "DRUM",
+    "factor": 200
+  },
+  {
+    "id": "UC6",
+    "itemId": "MI006",
+    "uom": "DRUM",
+    "factor": 200
+  },
+  {
+    "id": "UC7",
+    "itemId": "MI007",
+    "uom": "BAG",
+    "factor": 25
+  },
+  {
+    "id": "UC8",
+    "itemId": "MI008",
+    "uom": "DRUM",
+    "factor": 200
+  },
+  {
+    "id": "UC9",
+    "itemId": "MI009",
+    "uom": "DRUM",
+    "factor": 200
+  },
+  {
+    "id": "UC10",
+    "itemId": "MI010",
+    "uom": "ROLL",
+    "factor": 50
+  },
+  {
+    "id": "UC11",
+    "itemId": "MI011",
+    "uom": "DRUM",
+    "factor": 200
+  },
+  {
+    "id": "UC12",
+    "itemId": "MI012",
+    "uom": "BOX",
+    "factor": 10
+  },
+  {
+    "id": "UC13",
+    "itemId": "MI013",
+    "uom": "BOX",
+    "factor": 12
+  },
+  {
+    "id": "UC14",
+    "itemId": "MI014",
+    "uom": "ROLL",
+    "factor": 50
+  },
+  {
+    "id": "UC15",
+    "itemId": "MI015",
+    "uom": "DRUM",
+    "factor": 200
+  },
+  {
+    "id": "UC16",
+    "itemId": "MI016",
+    "uom": "DRUM",
+    "factor": 200
+  },
+  {
+    "id": "UC17",
+    "itemId": "MI018",
+    "uom": "BOX",
+    "factor": 1.44
+  },
+  {
+    "id": "UC18",
+    "itemId": "MI019",
+    "uom": "BAG",
+    "factor": 25
+  },
+  {
+    "id": "UC19",
+    "itemId": "MI020",
+    "uom": "DRUM",
+    "factor": 200
+  },
+  {
+    "id": "UC20",
+    "itemId": "MI024",
+    "uom": "BOX",
+    "factor": 12
+  },
+  {
+    "id": "UC21",
+    "itemId": "MI025",
+    "uom": "DRUM",
+    "factor": 200
+  }
+]

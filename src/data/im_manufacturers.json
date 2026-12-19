@@ -1,0 +1,79 @@
+[
+  {
+    "id": "M01",
+    "name": "Sika India Pvt Ltd",
+    "country": "India",
+    "contact": "",
+    "active": true
+  },
+  {
+    "id": "M02",
+    "name": "Fosroc Chemicals India",
+    "country": "India",
+    "contact": "",
+    "active": true
+  },
+  {
+    "id": "M03",
+    "name": "BASF Construction Chemicals",
+    "country": "Germany",
+    "contact": "",
+    "active": true
+  },
+  {
+    "id": "M04",
+    "name": "Asian Paints Ltd",
+    "country": "India",
+    "contact": "",
+    "active": true
+  },
+  {
+    "id": "M05",
+    "name": "Berger Paints India",
+    "country": "India",
+    "contact": "",
+    "active": true
+  },
+  {
+    "id": "M06",
+    "name": "Jotun India",
+    "country": "Norway",
+    "contact": "",
+    "active": true
+  },
+  {
+    "id": "M07",
+    "name": "Pidilite Industries",
+    "country": "India",
+    "contact": "",
+    "active": true
+  },
+  {
+    "id": "M08",
+    "name": "3M India",
+    "country": "USA",
+    "contact": "",
+    "active": true
+  },
+  {
+    "id": "M09",
+    "name": "Husqvarna Construction",
+    "country": "Sweden",
+    "contact": "",
+    "active": true
+  },
+  {
+    "id": "M10",
+    "name": "StepOn Engineering Pvt Ltd",
+    "country": "India",
+    "contact": "",
+    "active": true
+  },
+  {
+    "id": "M11",
+    "name": "Genuine HDPE Packaging Co.",
+    "country": "India",
+    "contact": "",
+    "active": true
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "I01",
+    "name": "Tower Crane 25T",
+    "type": "Machinery",
+    "unit": "Nos",
+    "opening": 2,
+    "minLevel": 1,
+    "rate": 2850000,
+    "code": "MC-001"
+  },
+  {
+    "id": "I02",
+    "name": "Welding Machine 400A",
+    "type": "Machinery",
+    "unit": "Nos",
+    "opening": 8,
+    "minLevel": 3,
+    "rate": 48000,
+    "code": "MC-002"
+  },
+  {
+    "id": "I03",
+    "name": "Angle Grinder 7\"",
+    "type": "Machinery",
+    "unit": "Nos",
+    "opening": 15,
+    "minLevel": 5,
+    "rate": 4200,
+    "code": "MC-003"
+  },
+  {
+    "id": "I04",
+    "name": "Hydraulic Jack 20T",
+    "type": "Machinery",
+    "unit": "Nos",
+    "opening": 6,
+    "minLevel": 2,
+    "rate": 12500,
+    "code": "MC-004"
+  },
+  {
+    "id": "I05",
+    "name": "Welding Electrodes 3.15mm",
+    "type": "Consumables",
+    "unit": "Pkt",
+    "opening": 120,
+    "minLevel": 40,
+    "rate": 420,
+    "code": "CN-001"
+  },
+  {
+    "id": "I06",
+    "name": "Cutting Disc 4\"",
+    "type": "Consumables",
+    "unit": "Nos",
+    "opening": 300,
+    "minLevel": 100,
+    "rate": 38,
+    "code": "CN-002"
+  },
+  {
+    "id": "I07",
+    "name": "Hand Gloves",
+    "type": "Consumables",
+    "unit": "Pair",
+    "opening": 200,
+    "minLevel": 60,
+    "rate": 55,
+    "code": "CN-003"
+  },
+  {
+    "id": "I08",
+    "name": "Industrial Grease 1kg",
+    "type": "Consumables",
+    "unit": "Nos",
+    "opening": 25,
+    "minLevel": 10,
+    "rate": 310,
+    "code": "CN-004"
+  },
+  {
+    "id": "I09",
+    "name": "MS Plate 10mm",
+    "type": "Materials",
+    "unit": "Kg",
+    "opening": 5000,
+    "minLevel": 1500,
+    "rate": 68,
+    "code": "MT-001"
+  },
+  {
+    "id": "I10",
+    "name": "MS Angle 50x50x6",
+    "type": "Materials",
+    "unit": "Kg",
+    "opening": 3200,
+    "minLevel": 1000,
+    "rate": 66,
+    "code": "MT-002"
+  },
+  {
+    "id": "I11",
+    "name": "TMT Bar 12mm",
+    "type": "Materials",
+    "unit": "Kg",
+    "opening": 4000,
+    "minLevel": 1200,
+    "rate": 64,
+    "code": "MT-003"
+  },
+  {
+    "id": "I12",
+    "name": "Cement OPC 53",
+    "type": "Materials",
+    "unit": "Bag",
+    "opening": 180,
+    "minLevel": 60,
+    "rate": 395,
+    "code": "MT-004"
+  }
+]

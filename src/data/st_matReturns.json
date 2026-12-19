@@ -1,0 +1,30 @@
+[
+  {
+    "id": "RT3TMM6I",
+    "no": "RET-0001",
+    "date": "2026-12-14",
+    "issueId": "MIHA5XSX",
+    "issueNo": "MIS-0001",
+    "lineId": "ILEXJU30",
+    "itemId": "MI001",
+    "baseQty": 20,
+    "condition": "Good",
+    "reason": "Excess material not required",
+    "status": "Inspected",
+    "createdBy": "Amit Deshmukh"
+  },
+  {
+    "id": "RTTNAK91",
+    "no": "RET-0002",
+    "date": "2026-12-17",
+    "issueId": "MIO8AVGX",
+    "issueNo": "MIS-0002",
+    "lineId": "ILO3LKB8",
+    "itemId": "MI015",
+    "baseQty": 5,
+    "condition": "Opened",
+    "reason": "Opened container, unused",
+    "status": "Pending Inspection",
+    "createdBy": "Sunil Jadhav"
+  }
+]

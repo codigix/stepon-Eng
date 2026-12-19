@@ -1,0 +1,51 @@
+[
+  {
+    "id": "RM",
+    "name": "Raw Material",
+    "prefix": "RM",
+    "description": "Raw Material items",
+    "active": true
+  },
+  {
+    "id": "SFG",
+    "name": "Semi-Finished Goods",
+    "prefix": "SFG",
+    "description": "Semi-Finished Goods items",
+    "active": true
+  },
+  {
+    "id": "FG",
+    "name": "Finished Goods",
+    "prefix": "FG",
+    "description": "Finished Goods items",
+    "active": true
+  },
+  {
+    "id": "CON",
+    "name": "Consumables",
+    "prefix": "CON",
+    "description": "Consumables items",
+    "active": true
+  },
+  {
+    "id": "TOOL",
+    "name": "Tools & Equipment",
+    "prefix": "TOOL",
+    "description": "Tools & Equipment items",
+    "active": true
+  },
+  {
+    "id": "SP",
+    "name": "Spare Parts",
+    "prefix": "SP",
+    "description": "Spare Parts items",
+    "active": true
+  },
+  {
+    "id": "PM",
+    "name": "Packaging Materials",
+    "prefix": "PM",
+    "description": "Packaging Materials items",
+    "active": true
+  }
+]

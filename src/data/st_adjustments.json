@@ -1,0 +1,34 @@
+[
+  {
+    "id": "AD7EVKM3",
+    "no": "ADJ-0001",
+    "date": "2026-12-16",
+    "stockId": "SB8",
+    "itemId": "MI007",
+    "batchNo": "QS-1201",
+    "warehouseId": "W1",
+    "systemQty": 8500,
+    "physicalQty": 8490,
+    "diff": -10,
+    "reason": "Physical count difference",
+    "remarks": "Weekly cycle count",
+    "status": "Applied",
+    "requestedBy": "Ganesh Pawar"
+  },
+  {
+    "id": "AD8BTRAK",
+    "no": "ADJ-0002",
+    "date": "2026-12-17",
+    "stockId": "SB9",
+    "itemId": "MI008",
+    "batchNo": "ZP-2601",
+    "warehouseId": "W3",
+    "systemQty": 150,
+    "physicalQty": 120,
+    "diff": -30,
+    "reason": "Spillage / evaporation",
+    "remarks": "Cycle count shows 30 L short",
+    "status": "Pending Approval",
+    "requestedBy": "Ganesh Pawar"
+  }
+]

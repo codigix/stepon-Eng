@@ -1,0 +1,44 @@
+[
+  {
+    "id": "V1",
+    "name": "Shree Steel Traders",
+    "gst": "27AAAPS1234F1Z5",
+    "phone": "9822011223"
+  },
+  {
+    "id": "V2",
+    "name": "Bharat Industrial Tools",
+    "gst": "27BBCPB5678K1Z2",
+    "phone": "9923344556"
+  },
+  {
+    "id": "V3",
+    "name": "Mahalaxmi Safety & Supplies",
+    "gst": "27CDEPM9012L1Z9",
+    "phone": "9765432109"
+  },
+  {
+    "id": "V4",
+    "name": "Deccan Cement Depot",
+    "gst": "27DEFPD3456M1Z4",
+    "phone": "9890123456"
+  },
+  {
+    "id": "V5",
+    "name": "Asian Resin & Chemical Traders",
+    "gst": "27AAHPA4455R1Z7",
+    "phone": "9822455100"
+  },
+  {
+    "id": "V6",
+    "name": "Pune Coatings Supply Co.",
+    "gst": "27BBKPP9988C1Z3",
+    "phone": "9890011223"
+  },
+  {
+    "id": "V7",
+    "name": "Tile World Industrial",
+    "gst": "27CCLPT1212D1Z1",
+    "phone": "9923001122"
+  }
+]

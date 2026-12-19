@@ -1,0 +1,114 @@
+[
+  {
+    "id": "SV01",
+    "code": "EPX",
+    "name": "Epoxy Floor Coatings",
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "SV02",
+    "code": "MCC",
+    "name": "Machine Coatings",
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "SV03",
+    "code": "STC",
+    "name": "Structural Coatings",
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "SV04",
+    "code": "WCC",
+    "name": "Wall & Ceiling Coatings",
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "SV05",
+    "code": "TIL",
+    "name": "Industrial Tiles",
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "SV06",
+    "code": "DPF",
+    "name": "Densi Polished Floorings",
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "SV07",
+    "code": "FJT",
+    "name": "Floor Joint Treatments",
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "SV08",
+    "code": "FBM",
+    "name": "Floor & Bay Markings",
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "SV09",
+    "code": "PUF",
+    "name": "PU Flooring",
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "SV10",
+    "code": "PUC",
+    "name": "PU Concrete Flooring",
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "SV11",
+    "code": "ESD",
+    "name": "ESD Flooring",
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "SV12",
+    "code": "CRF",
+    "name": "Chemical Resistant Flooring",
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "SV13",
+    "code": "PUW",
+    "name": "Polyurea Waterproofing",
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "SV14",
+    "code": "PRC",
+    "name": "Protective Coatings",
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "SV15",
+    "code": "OEM",
+    "name": "OEM Coatings",
+    "description": "",
+    "active": true
+  },
+  {
+    "id": "SV16",
+    "code": "DEC",
+    "name": "Decorative Flooring",
+    "description": "",
+    "active": true
+  }
+]

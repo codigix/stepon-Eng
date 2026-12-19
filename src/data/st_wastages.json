@@ -1,0 +1,28 @@
+[
+  {
+    "id": "WSLEG50F",
+    "no": "WST-0001",
+    "date": "2026-12-14",
+    "source": "Issued material",
+    "issueNo": "MIS-0001",
+    "itemId": "MI001",
+    "batchNo": "EP-2406",
+    "baseQty": 5,
+    "reason": "Spillage",
+    "remarks": "Drum tipped during mixing",
+    "createdBy": "Amit Deshmukh"
+  },
+  {
+    "id": "WSBA2QXC",
+    "no": "WST-0002",
+    "date": "2026-12-16",
+    "source": "Warehouse stock",
+    "issueNo": "",
+    "itemId": "MI013",
+    "batchNo": "PS-2603",
+    "baseQty": 10,
+    "reason": "Damaged in handling",
+    "remarks": "Cartridges crushed during stacking",
+    "createdBy": "Ganesh Pawar"
+  }
+]

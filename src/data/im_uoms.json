@@ -1,0 +1,107 @@
+[
+  {
+    "id": "KG",
+    "code": "KG",
+    "name": "Kilogram",
+    "group": "Weight",
+    "active": true
+  },
+  {
+    "id": "GM",
+    "code": "GM",
+    "name": "Gram",
+    "group": "Weight",
+    "active": true
+  },
+  {
+    "id": "LTR",
+    "code": "LTR",
+    "name": "Litre",
+    "group": "Volume",
+    "active": true
+  },
+  {
+    "id": "ML",
+    "code": "ML",
+    "name": "Millilitre",
+    "group": "Volume",
+    "active": true
+  },
+  {
+    "id": "NOS",
+    "code": "NOS",
+    "name": "Numbers",
+    "group": "Count",
+    "active": true
+  },
+  {
+    "id": "PCS",
+    "code": "PCS",
+    "name": "Pieces",
+    "group": "Count",
+    "active": true
+  },
+  {
+    "id": "SET",
+    "code": "SET",
+    "name": "Set",
+    "group": "Count",
+    "active": true
+  },
+  {
+    "id": "BOX",
+    "code": "BOX",
+    "name": "Box",
+    "group": "Packing",
+    "active": true
+  },
+  {
+    "id": "BAG",
+    "code": "BAG",
+    "name": "Bag",
+    "group": "Packing",
+    "active": true
+  },
+  {
+    "id": "DRUM",
+    "code": "DRUM",
+    "name": "Drum",
+    "group": "Packing",
+    "active": true
+  },
+  {
+    "id": "MTR",
+    "code": "MTR",
+    "name": "Metre",
+    "group": "Length",
+    "active": true
+  },
+  {
+    "id": "SQM",
+    "code": "SQM",
+    "name": "Square Metre",
+    "group": "Area",
+    "active": true
+  },
+  {
+    "id": "CUM",
+    "code": "CUM",
+    "name": "Cubic Metre",
+    "group": "Volume",
+    "active": true
+  },
+  {
+    "id": "TON",
+    "code": "TON",
+    "name": "Tonne",
+    "group": "Weight",
+    "active": true
+  },
+  {
+    "id": "ROLL",
+    "code": "ROLL",
+    "name": "Roll",
+    "group": "Packing",
+    "active": true
+  }
+]

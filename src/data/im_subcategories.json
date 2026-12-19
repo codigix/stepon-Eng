@@ -1,0 +1,212 @@
+[
+  {
+    "id": "SC01",
+    "categoryId": "C02",
+    "name": "Epoxy Resin",
+    "active": true
+  },
+  {
+    "id": "SC02",
+    "categoryId": "C02",
+    "name": "PU Resin",
+    "active": true
+  },
+  {
+    "id": "SC03",
+    "categoryId": "C02",
+    "name": "Polyurea Resin",
+    "active": true
+  },
+  {
+    "id": "SC04",
+    "categoryId": "C03",
+    "name": "Amine Hardener",
+    "active": true
+  },
+  {
+    "id": "SC05",
+    "categoryId": "C03",
+    "name": "Isocyanate Hardener",
+    "active": true
+  },
+  {
+    "id": "SC06",
+    "categoryId": "C04",
+    "name": "Epoxy Primer",
+    "active": true
+  },
+  {
+    "id": "SC07",
+    "categoryId": "C04",
+    "name": "PU Primer",
+    "active": true
+  },
+  {
+    "id": "SC08",
+    "categoryId": "C04",
+    "name": "Zinc Rich Primer",
+    "active": true
+  },
+  {
+    "id": "SC09",
+    "categoryId": "C04",
+    "name": "Conductive Primer",
+    "active": true
+  },
+  {
+    "id": "SC10",
+    "categoryId": "C05",
+    "name": "Epoxy Coating",
+    "active": true
+  },
+  {
+    "id": "SC11",
+    "categoryId": "C05",
+    "name": "PU Topcoat",
+    "active": true
+  },
+  {
+    "id": "SC12",
+    "categoryId": "C05",
+    "name": "Anti-Corrosive Coating",
+    "active": true
+  },
+  {
+    "id": "SC13",
+    "categoryId": "C06",
+    "name": "Marking Paint",
+    "active": true
+  },
+  {
+    "id": "SC14",
+    "categoryId": "C06",
+    "name": "Wall & Ceiling Paint",
+    "active": true
+  },
+  {
+    "id": "SC15",
+    "categoryId": "C07",
+    "name": "Quartz Sand",
+    "active": true
+  },
+  {
+    "id": "SC16",
+    "categoryId": "C07",
+    "name": "Silica Filler",
+    "active": true
+  },
+  {
+    "id": "SC17",
+    "categoryId": "C01",
+    "name": "Densifier",
+    "active": true
+  },
+  {
+    "id": "SC18",
+    "categoryId": "C01",
+    "name": "Cleaner",
+    "active": true
+  },
+  {
+    "id": "SC19",
+    "categoryId": "C10",
+    "name": "PU Sealant",
+    "active": true
+  },
+  {
+    "id": "SC20",
+    "categoryId": "C10",
+    "name": "Polysulphide Sealant",
+    "active": true
+  },
+  {
+    "id": "SC21",
+    "categoryId": "C12",
+    "name": "Industrial Tile",
+    "active": true
+  },
+  {
+    "id": "SC22",
+    "categoryId": "C14",
+    "name": "Diamond Pads",
+    "active": true
+  },
+  {
+    "id": "SC23",
+    "categoryId": "C14",
+    "name": "Grinding Discs",
+    "active": true
+  },
+  {
+    "id": "SC24",
+    "categoryId": "C15",
+    "name": "Application Tools",
+    "active": true
+  },
+  {
+    "id": "SC25",
+    "categoryId": "C15",
+    "name": "Hand Tools",
+    "active": true
+  },
+  {
+    "id": "SC26",
+    "categoryId": "C16",
+    "name": "Mixer",
+    "active": true
+  },
+  {
+    "id": "SC27",
+    "categoryId": "C16",
+    "name": "Grinder",
+    "active": true
+  },
+  {
+    "id": "SC28",
+    "categoryId": "C17",
+    "name": "Machine Spares",
+    "active": true
+  },
+  {
+    "id": "SC29",
+    "categoryId": "C18",
+    "name": "Drums",
+    "active": true
+  },
+  {
+    "id": "SC30",
+    "categoryId": "C18",
+    "name": "Bags",
+    "active": true
+  },
+  {
+    "id": "SC31",
+    "categoryId": "C19",
+    "name": "PPE",
+    "active": true
+  },
+  {
+    "id": "SC32",
+    "categoryId": "C09",
+    "name": "Decorative Flakes",
+    "active": true
+  },
+  {
+    "id": "SC33",
+    "categoryId": "C09",
+    "name": "Pigments",
+    "active": true
+  },
+  {
+    "id": "SC34",
+    "categoryId": "C13",
+    "name": "Membrane",
+    "active": true
+  },
+  {
+    "id": "SC35",
+    "categoryId": "C20",
+    "name": "General",
+    "active": true
+  }
+]

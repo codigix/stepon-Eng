@@ -1,0 +1,78 @@
+[
+  {
+    "id": "IS1",
+    "slipNo": "ISS-0001",
+    "date": "2026-12-03",
+    "costCentreId": "CC1",
+    "issuedTo": "E02",
+    "authorisedBy": "Rajesh Patil",
+    "signature": null,
+    "lines": [
+      {
+        "itemId": "I09",
+        "qty": 1800
+      },
+      {
+        "itemId": "I05",
+        "qty": 40
+      }
+    ]
+  },
+  {
+    "id": "IS2",
+    "slipNo": "ISS-0002",
+    "date": "2026-12-08",
+    "costCentreId": "CC2",
+    "issuedTo": "E03",
+    "authorisedBy": "Rajesh Patil",
+    "signature": null,
+    "lines": [
+      {
+        "itemId": "I10",
+        "qty": 900
+      },
+      {
+        "itemId": "I02",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "id": "IS3",
+    "slipNo": "ISS-0003",
+    "date": "2026-12-12",
+    "costCentreId": "CC4",
+    "issuedTo": "E06",
+    "authorisedBy": "Amit Deshmukh",
+    "signature": null,
+    "lines": [
+      {
+        "itemId": "I06",
+        "qty": 250
+      },
+      {
+        "itemId": "I07",
+        "qty": 180
+      }
+    ]
+  },
+  {
+    "id": "IS4",
+    "slipNo": "ISS-0004",
+    "date": "2026-12-17",
+    "costCentreId": "CC1",
+    "issuedTo": "E02",
+    "authorisedBy": "Rajesh Patil",
+    "signature": null,
+    "lines": [
+      {
+        "itemId": "I12",
+        "qty": 130
+      },
+      {
+        "itemId": "I11",
+        "qty": 3500
+      }
+    ]
+  }
+]

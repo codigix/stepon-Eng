@@ -1,0 +1,42 @@
+[
+  {
+    "id": "O1",
+    "empId": "E04",
+    "date": "2026-11-08",
+    "hours": 3,
+    "reason": "Machine breakdown repair",
+    "status": "Approved"
+  },
+  {
+    "id": "O2",
+    "empId": "E06",
+    "date": "2026-11-15",
+    "hours": 4,
+    "reason": "Urgent fabrication delivery",
+    "status": "Approved"
+  },
+  {
+    "id": "O3",
+    "empId": "E05",
+    "date": "2026-11-22",
+    "hours": 2.5,
+    "reason": "Panel wiring completion",
+    "status": "Approved"
+  },
+  {
+    "id": "O4",
+    "empId": "E04",
+    "date": "2026-12-09",
+    "hours": 3,
+    "reason": "Crane maintenance",
+    "status": "Pending"
+  },
+  {
+    "id": "O5",
+    "empId": "E10",
+    "date": "2026-12-12",
+    "hours": 2,
+    "reason": "Structure alignment",
+    "status": "Pending"
+  }
+]

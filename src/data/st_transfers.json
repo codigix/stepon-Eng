@@ -1,0 +1,19 @@
+[
+  {
+    "id": "TRAWFEBN",
+    "no": "TRF-0001",
+    "date": "2026-12-14",
+    "fromWh": "W1",
+    "toWh": "W2",
+    "remarks": "For Taloja warehouse project",
+    "lines": [
+      {
+        "itemId": "MI007",
+        "baseQty": 500,
+        "qty": 500,
+        "uom": "KG"
+      }
+    ],
+    "createdBy": "Ganesh Pawar"
+  }
+]

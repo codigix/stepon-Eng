@@ -1,0 +1,425 @@
+[
+  {
+    "id": "AU1",
+    "ts": "2026-08-03",
+    "user": "Pooja Joshi",
+    "module": "Item Master",
+    "action": "Create",
+    "ref": "RM-0001",
+    "detail": "Epoxy Resin LR-100 (Bisphenol-A)"
+  },
+  {
+    "id": "AU2",
+    "ts": "2026-08-04",
+    "user": "Ganesh Pawar",
+    "module": "Item Master",
+    "action": "Create",
+    "ref": "RM-0002",
+    "detail": "Epoxy Hardener HR-200 (Polyamine)"
+  },
+  {
+    "id": "AU3",
+    "ts": "2026-08-05",
+    "user": "Pooja Joshi",
+    "module": "Item Master",
+    "action": "Create",
+    "ref": "RM-0003",
+    "detail": "PU Polyol Resin PR-50"
+  },
+  {
+    "id": "AU4",
+    "ts": "2026-08-06",
+    "user": "Ganesh Pawar",
+    "module": "Item Master",
+    "action": "Create",
+    "ref": "RM-0004",
+    "detail": "PU Isocyanate Hardener MDI-30"
+  },
+  {
+    "id": "AU5",
+    "ts": "2026-08-07",
+    "user": "Pooja Joshi",
+    "module": "Item Master",
+    "action": "Create",
+    "ref": "RM-0005",
+    "detail": "Polyurea Base Component A"
+  },
+  {
+    "id": "AU6",
+    "ts": "2026-08-08",
+    "user": "Ganesh Pawar",
+    "module": "Item Master",
+    "action": "Create",
+    "ref": "RM-0006",
+    "detail": "Polyurea Isocyanate Component B"
+  },
+  {
+    "id": "AU7",
+    "ts": "2026-08-09",
+    "user": "Pooja Joshi",
+    "module": "Item Master",
+    "action": "Create",
+    "ref": "RM-0007",
+    "detail": "Quartz Sand 0.3-0.6 mm"
+  },
+  {
+    "id": "AU8",
+    "ts": "2026-08-10",
+    "user": "Ganesh Pawar",
+    "module": "Item Master",
+    "action": "Create",
+    "ref": "RM-0008",
+    "detail": "Epoxy Primer 2K (Solvent Free)"
+  },
+  {
+    "id": "AU9",
+    "ts": "2026-09-11",
+    "user": "Pooja Joshi",
+    "module": "Item Master",
+    "action": "Create",
+    "ref": "RM-0009",
+    "detail": "ESD Conductive Primer"
+  },
+  {
+    "id": "AU10",
+    "ts": "2026-09-12",
+    "user": "Ganesh Pawar",
+    "module": "Item Master",
+    "action": "Create",
+    "ref": "CON-0001",
+    "detail": "Copper Earthing Tape 20mm"
+  },
+  {
+    "id": "AU11",
+    "ts": "2026-09-13",
+    "user": "Pooja Joshi",
+    "module": "Item Master",
+    "action": "Create",
+    "ref": "RM-0010",
+    "detail": "Lithium Silicate Concrete Densifier"
+  },
+  {
+    "id": "AU12",
+    "ts": "2026-09-14",
+    "user": "Ganesh Pawar",
+    "module": "Item Master",
+    "action": "Create",
+    "ref": "CON-0002",
+    "detail": "Diamond Grinding Pads 100 Grit"
+  },
+  {
+    "id": "AU13",
+    "ts": "2026-09-15",
+    "user": "Pooja Joshi",
+    "module": "Item Master",
+    "action": "Create",
+    "ref": "RM-0011",
+    "detail": "PU Joint Sealant 310ml Cartridge"
+  },
+  {
+    "id": "AU14",
+    "ts": "2026-09-16",
+    "user": "Ganesh Pawar",
+    "module": "Item Master",
+    "action": "Create",
+    "ref": "CON-0003",
+    "detail": "PE Backer Rod 12mm"
+  },
+  {
+    "id": "AU15",
+    "ts": "2026-09-17",
+    "user": "Pooja Joshi",
+    "module": "Item Master",
+    "action": "Create",
+    "ref": "RM-0012",
+    "detail": "Floor Marking Paint - Safety Yellow"
+  },
+  {
+    "id": "AU16",
+    "ts": "2026-09-18",
+    "user": "Ganesh Pawar",
+    "module": "Item Master",
+    "action": "Create",
+    "ref": "RM-0013",
+    "detail": "Zinc-Rich Epoxy Primer"
+  },
+  {
+    "id": "AU17",
+    "ts": "2026-10-19",
+    "user": "Pooja Joshi",
+    "module": "Item Master",
+    "action": "Create",
+    "ref": "FG-0001",
+    "detail": "Epoxy Self-Leveling System 3mm (Kit)"
+  },
+  {
+    "id": "AU18",
+    "ts": "2026-10-20",
+    "user": "Ganesh Pawar",
+    "module": "Item Master",
+    "action": "Create",
+    "ref": "RM-0014",
+    "detail": "Industrial Floor Tile 300x300x12"
+  },
+  {
+    "id": "AU19",
+    "ts": "2026-10-21",
+    "user": "Pooja Joshi",
+    "module": "Item Master",
+    "action": "Create",
+    "ref": "RM-0015",
+    "detail": "Decorative Vinyl Flakes 3mm"
+  },
+  {
+    "id": "AU20",
+    "ts": "2026-10-22",
+    "user": "Ganesh Pawar",
+    "module": "Item Master",
+    "action": "Create",
+    "ref": "RM-0016",
+    "detail": "PU Clear Topcoat UV Stable"
+  },
+  {
+    "id": "AU21",
+    "ts": "2026-10-23",
+    "user": "Pooja Joshi",
+    "module": "Item Master",
+    "action": "Create",
+    "ref": "TOOL-0001",
+    "detail": "Epoxy Mixing Paddle 120mm"
+  },
+  {
+    "id": "AU22",
+    "ts": "2026-10-24",
+    "user": "Ganesh Pawar",
+    "module": "Item Master",
+    "action": "Create",
+    "ref": "SP-0001",
+    "detail": "Planetary Mixer Gearbox Seal Kit"
+  },
+  {
+    "id": "AU23",
+    "ts": "2026-10-25",
+    "user": "Pooja Joshi",
+    "module": "Item Master",
+    "action": "Create",
+    "ref": "PM-0001",
+    "detail": "Empty HDPE Drum 20L"
+  },
+  {
+    "id": "AU24",
+    "ts": "2026-10-26",
+    "user": "Ganesh Pawar",
+    "module": "Item Master",
+    "action": "Create",
+    "ref": "CON-0004",
+    "detail": "Respirator Cartridge OV/AG"
+  },
+  {
+    "id": "AU25",
+    "ts": "2026-11-03",
+    "user": "Pooja Joshi",
+    "module": "Item Master",
+    "action": "Create",
+    "ref": "RM-0017",
+    "detail": "Wall & Ceiling Emulsion Paint - White"
+  },
+  {
+    "id": "AU14UZFC",
+    "ts": "2026-12-02",
+    "user": "Ganesh Pawar",
+    "module": "Stock Inward",
+    "action": "Post GRN",
+    "ref": "GRN-0001",
+    "detail": "2 line(s)"
+  },
+  {
+    "id": "AUI4FL2M",
+    "ts": "2026-12-05",
+    "user": "Ganesh Pawar",
+    "module": "Stock Inward",
+    "action": "Post GRN",
+    "ref": "GRN-0002",
+    "detail": "1 line(s)"
+  },
+  {
+    "id": "AUNPCJJM",
+    "ts": "2026-12-10",
+    "user": "Ganesh Pawar",
+    "module": "Stock Inward",
+    "action": "Post GRN",
+    "ref": "GRN-0003",
+    "detail": "1 line(s)"
+  },
+  {
+    "id": "AUTMHY6H",
+    "ts": "2026-12-15",
+    "user": "Ganesh Pawar",
+    "module": "Stock Inward",
+    "action": "Post GRN",
+    "ref": "GRN-0004",
+    "detail": "1 line(s)"
+  },
+  {
+    "id": "AU3HZZZH",
+    "ts": "2026-12-18",
+    "user": "Ganesh Pawar",
+    "module": "Stock Inward",
+    "action": "Post GRN",
+    "ref": "GRN-0005",
+    "detail": "1 line(s)"
+  },
+  {
+    "id": "AU49M5AN",
+    "ts": "2026-12-03",
+    "user": "Rohit Sawant",
+    "module": "Quality",
+    "action": "Inspection",
+    "ref": "QC-0001",
+    "detail": "Accepted 800, rejected 0"
+  },
+  {
+    "id": "AUXV304D",
+    "ts": "2026-12-03",
+    "user": "Rohit Sawant",
+    "module": "Quality",
+    "action": "Inspection",
+    "ref": "QC-0002",
+    "detail": "Accepted 400, rejected 0"
+  },
+  {
+    "id": "AUXHPM0B",
+    "ts": "2026-12-06",
+    "user": "Rohit Sawant",
+    "module": "Quality",
+    "action": "Inspection",
+    "ref": "QC-0003",
+    "detail": "Accepted 300, rejected 100"
+  },
+  {
+    "id": "AUGTSVE7",
+    "ts": "2026-12-18",
+    "user": "Rohit Sawant",
+    "module": "Quality",
+    "action": "Inspection",
+    "ref": "QC-0005",
+    "detail": "Accepted 60, rejected 0"
+  },
+  {
+    "id": "AUL414EB",
+    "ts": "2026-12-08",
+    "user": "Ganesh Pawar",
+    "module": "Material Issue",
+    "action": "Issue",
+    "ref": "MIS-0001",
+    "detail": "2 line(s)"
+  },
+  {
+    "id": "AU4VQ1OU",
+    "ts": "2026-12-12",
+    "user": "Ganesh Pawar",
+    "module": "Material Issue",
+    "action": "Issue",
+    "ref": "MIS-0002",
+    "detail": "2 line(s)"
+  },
+  {
+    "id": "AUWLOO2L",
+    "ts": "2026-12-13",
+    "user": "Amit Deshmukh",
+    "module": "Consumption",
+    "action": "Consume",
+    "ref": "CON-0001",
+    "detail": "150 KG from MIS-0001"
+  },
+  {
+    "id": "AU9U57FA",
+    "ts": "2026-12-13",
+    "user": "Amit Deshmukh",
+    "module": "Consumption",
+    "action": "Consume",
+    "ref": "CON-0002",
+    "detail": "40 KG from MIS-0001"
+  },
+  {
+    "id": "AU83QLLK",
+    "ts": "2026-12-16",
+    "user": "Sunil Jadhav",
+    "module": "Consumption",
+    "action": "Consume",
+    "ref": "CON-0003",
+    "detail": "40 PCS from MIS-0002"
+  },
+  {
+    "id": "AUWIR5V4",
+    "ts": "2026-12-14",
+    "user": "Amit Deshmukh",
+    "module": "Wastage",
+    "action": "Write-off",
+    "ref": "WST-0001",
+    "detail": "5 KG (Spillage)"
+  },
+  {
+    "id": "AU6L6O2O",
+    "ts": "2026-12-14",
+    "user": "Amit Deshmukh",
+    "module": "Material Return",
+    "action": "Return",
+    "ref": "RET-0001",
+    "detail": "20 KG from MIS-0001"
+  },
+  {
+    "id": "AU3QPVEE",
+    "ts": "2026-12-15",
+    "user": "Rohit Sawant",
+    "module": "Quality",
+    "action": "Inspection",
+    "ref": "QC-0006",
+    "detail": "Accepted 20, rejected 0"
+  },
+  {
+    "id": "AUWSLQMC",
+    "ts": "2026-12-17",
+    "user": "Sunil Jadhav",
+    "module": "Material Return",
+    "action": "Return",
+    "ref": "RET-0002",
+    "detail": "5 LTR from MIS-0002"
+  },
+  {
+    "id": "AUE1OQQU",
+    "ts": "2026-12-16",
+    "user": "Ganesh Pawar",
+    "module": "Wastage",
+    "action": "Write-off",
+    "ref": "WST-0002",
+    "detail": "10 PCS (Damaged in handling)"
+  },
+  {
+    "id": "AU7137CQ",
+    "ts": "2026-12-14",
+    "user": "Ganesh Pawar",
+    "module": "Stock Transfer",
+    "action": "Transfer",
+    "ref": "TRF-0001",
+    "detail": "1 line(s)"
+  },
+  {
+    "id": "AU3HIQ52",
+    "ts": "2026-12-16",
+    "user": "Ganesh Pawar",
+    "module": "Stock Adjustment",
+    "action": "Adjust",
+    "ref": "ADJ-0001",
+    "detail": "-10 KG"
+  },
+  {
+    "id": "AUSI2BPC",
+    "ts": "2026-12-17",
+    "user": "Ganesh Pawar",
+    "module": "Stock Adjustment",
+    "action": "Request",
+    "ref": "ADJ-0002",
+    "detail": "-30 LTR"
+  }
+]

@@ -1,0 +1,227 @@
+[
+  {
+    "id": "IS1",
+    "itemId": "MI001",
+    "serviceId": "SV01"
+  },
+  {
+    "id": "IS2",
+    "itemId": "MI001",
+    "serviceId": "SV12"
+  },
+  {
+    "id": "IS3",
+    "itemId": "MI001",
+    "serviceId": "SV14"
+  },
+  {
+    "id": "IS4",
+    "itemId": "MI002",
+    "serviceId": "SV01"
+  },
+  {
+    "id": "IS5",
+    "itemId": "MI002",
+    "serviceId": "SV12"
+  },
+  {
+    "id": "IS6",
+    "itemId": "MI002",
+    "serviceId": "SV14"
+  },
+  {
+    "id": "IS7",
+    "itemId": "MI003",
+    "serviceId": "SV09"
+  },
+  {
+    "id": "IS8",
+    "itemId": "MI003",
+    "serviceId": "SV10"
+  },
+  {
+    "id": "IS9",
+    "itemId": "MI004",
+    "serviceId": "SV09"
+  },
+  {
+    "id": "IS10",
+    "itemId": "MI004",
+    "serviceId": "SV10"
+  },
+  {
+    "id": "IS11",
+    "itemId": "MI005",
+    "serviceId": "SV13"
+  },
+  {
+    "id": "IS12",
+    "itemId": "MI005",
+    "serviceId": "SV14"
+  },
+  {
+    "id": "IS13",
+    "itemId": "MI006",
+    "serviceId": "SV13"
+  },
+  {
+    "id": "IS14",
+    "itemId": "MI006",
+    "serviceId": "SV14"
+  },
+  {
+    "id": "IS15",
+    "itemId": "MI007",
+    "serviceId": "SV01"
+  },
+  {
+    "id": "IS16",
+    "itemId": "MI007",
+    "serviceId": "SV10"
+  },
+  {
+    "id": "IS17",
+    "itemId": "MI007",
+    "serviceId": "SV16"
+  },
+  {
+    "id": "IS18",
+    "itemId": "MI007",
+    "serviceId": "SV12"
+  },
+  {
+    "id": "IS19",
+    "itemId": "MI008",
+    "serviceId": "SV01"
+  },
+  {
+    "id": "IS20",
+    "itemId": "MI008",
+    "serviceId": "SV11"
+  },
+  {
+    "id": "IS21",
+    "itemId": "MI008",
+    "serviceId": "SV06"
+  },
+  {
+    "id": "IS22",
+    "itemId": "MI008",
+    "serviceId": "SV12"
+  },
+  {
+    "id": "IS23",
+    "itemId": "MI009",
+    "serviceId": "SV11"
+  },
+  {
+    "id": "IS24",
+    "itemId": "MI010",
+    "serviceId": "SV11"
+  },
+  {
+    "id": "IS25",
+    "itemId": "MI011",
+    "serviceId": "SV06"
+  },
+  {
+    "id": "IS26",
+    "itemId": "MI012",
+    "serviceId": "SV06"
+  },
+  {
+    "id": "IS27",
+    "itemId": "MI013",
+    "serviceId": "SV07"
+  },
+  {
+    "id": "IS28",
+    "itemId": "MI013",
+    "serviceId": "SV09"
+  },
+  {
+    "id": "IS29",
+    "itemId": "MI014",
+    "serviceId": "SV07"
+  },
+  {
+    "id": "IS30",
+    "itemId": "MI015",
+    "serviceId": "SV08"
+  },
+  {
+    "id": "IS31",
+    "itemId": "MI016",
+    "serviceId": "SV02"
+  },
+  {
+    "id": "IS32",
+    "itemId": "MI016",
+    "serviceId": "SV03"
+  },
+  {
+    "id": "IS33",
+    "itemId": "MI016",
+    "serviceId": "SV14"
+  },
+  {
+    "id": "IS34",
+    "itemId": "MI016",
+    "serviceId": "SV15"
+  },
+  {
+    "id": "IS35",
+    "itemId": "MI017",
+    "serviceId": "SV01"
+  },
+  {
+    "id": "IS36",
+    "itemId": "MI017",
+    "serviceId": "SV12"
+  },
+  {
+    "id": "IS37",
+    "itemId": "MI018",
+    "serviceId": "SV05"
+  },
+  {
+    "id": "IS38",
+    "itemId": "MI019",
+    "serviceId": "SV16"
+  },
+  {
+    "id": "IS39",
+    "itemId": "MI020",
+    "serviceId": "SV16"
+  },
+  {
+    "id": "IS40",
+    "itemId": "MI020",
+    "serviceId": "SV09"
+  },
+  {
+    "id": "IS41",
+    "itemId": "MI020",
+    "serviceId": "SV15"
+  },
+  {
+    "id": "IS42",
+    "itemId": "MI021",
+    "serviceId": "SV01"
+  },
+  {
+    "id": "IS43",
+    "itemId": "MI021",
+    "serviceId": "SV09"
+  },
+  {
+    "id": "IS44",
+    "itemId": "MI021",
+    "serviceId": "SV10"
+  },
+  {
+    "id": "IS45",
+    "itemId": "MI025",
+    "serviceId": "SV04"
+  }
+]

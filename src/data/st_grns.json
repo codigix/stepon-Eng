@@ -1,0 +1,145 @@
+[
+  {
+    "id": "GRNS5U1O4",
+    "no": "GRN-0001",
+    "date": "2026-12-02",
+    "vendorId": "V5",
+    "billNo": "ARC/4410",
+    "warehouseId": "W3",
+    "remarks": "Monthly chemical supply",
+    "lines": [
+      {
+        "id": "GRNS5U1O4-0",
+        "itemId": "MI001",
+        "qty": 4,
+        "uom": "DRUM",
+        "baseQty": 800,
+        "rate": 52000,
+        "batchNo": "EP-2412",
+        "mfgDate": "2026-11-10",
+        "expiryDate": "2027-11-10",
+        "qc": "Accepted",
+        "stockId": "SBZA4J6M"
+      },
+      {
+        "id": "GRNS5U1O4-1",
+        "itemId": "MI002",
+        "qty": 2,
+        "uom": "DRUM",
+        "baseQty": 400,
+        "rate": 48000,
+        "batchNo": "EH-2413",
+        "mfgDate": "2026-11-12",
+        "expiryDate": "2027-11-12",
+        "qc": "Accepted",
+        "stockId": "SB3YN1GB"
+      }
+    ],
+    "status": "Completed",
+    "createdBy": "Ganesh Pawar"
+  },
+  {
+    "id": "GRNG30KCZ",
+    "no": "GRN-0002",
+    "date": "2026-12-05",
+    "vendorId": "V6",
+    "billNo": "PCS/1180",
+    "warehouseId": "W3",
+    "remarks": "",
+    "lines": [
+      {
+        "id": "GRNG30KCZ-0",
+        "itemId": "MI003",
+        "qty": 2,
+        "uom": "DRUM",
+        "baseQty": 400,
+        "rate": 68000,
+        "batchNo": "PP-2512",
+        "mfgDate": "2026-11-01",
+        "expiryDate": "2027-08-01",
+        "qc": "Partially Accepted",
+        "stockId": "SBQRYZJ4"
+      }
+    ],
+    "status": "Completed",
+    "createdBy": "Ganesh Pawar"
+  },
+  {
+    "id": "GRNQQ91YL",
+    "no": "GRN-0003",
+    "date": "2026-12-10",
+    "vendorId": "V5",
+    "billNo": "ARC/4452",
+    "warehouseId": "W3",
+    "remarks": "Urgent for ESD project",
+    "lines": [
+      {
+        "id": "GRNQQ91YL-0",
+        "itemId": "MI009",
+        "qty": 100,
+        "uom": "LTR",
+        "baseQty": 100,
+        "rate": 410,
+        "batchNo": "ES-2612",
+        "mfgDate": "2026-12-01",
+        "expiryDate": "2027-09-01",
+        "qc": "Pending",
+        "stockId": "SBBT309X"
+      }
+    ],
+    "status": "Pending QC",
+    "createdBy": "Ganesh Pawar"
+  },
+  {
+    "id": "GRNHFG3CA",
+    "no": "GRN-0004",
+    "date": "2026-12-15",
+    "vendorId": "V2",
+    "billNo": "BIT/0912",
+    "warehouseId": "W1",
+    "remarks": "",
+    "lines": [
+      {
+        "id": "GRNHFG3CA-0",
+        "itemId": "MI007",
+        "qty": 40,
+        "uom": "BAG",
+        "baseQty": 1000,
+        "rate": 160,
+        "batchNo": "QS-1212",
+        "mfgDate": "2026-12-01",
+        "expiryDate": "",
+        "qc": "Not required",
+        "stockId": "SBCK1R96"
+      }
+    ],
+    "status": "Completed",
+    "createdBy": "Ganesh Pawar"
+  },
+  {
+    "id": "GRNJIS9CM",
+    "no": "GRN-0005",
+    "date": "2026-12-18",
+    "vendorId": "V6",
+    "billNo": "PCS/1199",
+    "warehouseId": "W3",
+    "remarks": "",
+    "lines": [
+      {
+        "id": "GRNJIS9CM-0",
+        "itemId": "MI013",
+        "qty": 120,
+        "uom": "PCS",
+        "baseQty": 120,
+        "rate": 240,
+        "batchNo": "PS-2612B",
+        "mfgDate": "2026-12-05",
+        "expiryDate": "2027-09-30",
+        "qc": "Partial (on hold)",
+        "stockId": "SBJR8COI"
+      }
+    ],
+    "status": "Pending QC",
+    "createdBy": "Ganesh Pawar"
+  }
+]

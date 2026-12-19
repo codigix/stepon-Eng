@@ -1,0 +1,37 @@
+[
+  {
+    "id": "LR1",
+    "empId": "E04",
+    "date": "2026-12-10",
+    "type": "Late arrival",
+    "time": "09:48",
+    "category": "Transport breakdown",
+    "reason": "Company bus broke down on Chakan road",
+    "status": "Approved",
+    "decidedBy": "Amit Deshmukh",
+    "applied": "2026-12-10"
+  },
+  {
+    "id": "LR2",
+    "empId": "E06",
+    "date": "2026-12-17",
+    "type": "Short leave (permission)",
+    "time": "15:30",
+    "till": "17:30",
+    "category": "Personal",
+    "reason": "Bank work",
+    "status": "Pending",
+    "applied": "2026-12-16"
+  },
+  {
+    "id": "LR3",
+    "empId": "E08",
+    "date": "2026-12-18",
+    "type": "Late arrival",
+    "time": "09:40",
+    "category": "Traffic",
+    "reason": "Heavy traffic due to accident",
+    "status": "Pending",
+    "applied": "2026-12-18"
+  }
+]

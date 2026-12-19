@@ -1,0 +1,112 @@
+[
+  {
+    "id": "MIHA5XSX",
+    "no": "MIS-0001",
+    "date": "2026-12-08",
+    "warehouseId": "W3",
+    "costCentreId": "CC1",
+    "issuedTo": "E02",
+    "serviceId": "SV01",
+    "purpose": "Epoxy flooring - Bay 3",
+    "authorisedBy": "Rajesh Patil",
+    "signature": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==",
+    "lines": [
+      {
+        "id": "ILEXJU30",
+        "itemId": "MI001",
+        "uom": "KG",
+        "qty": 200,
+        "baseQty": 200,
+        "allocations": [
+          {
+            "stockId": "SB1",
+            "batchNo": "EP-2406",
+            "mfgDate": "2026-03-10",
+            "expiryDate": "2027-03-10",
+            "qty": 200,
+            "open": 25
+          }
+        ],
+        "consumed": 150,
+        "returned": 20,
+        "wasted": 5
+      },
+      {
+        "id": "ILPKRE6K",
+        "itemId": "MI002",
+        "uom": "KG",
+        "qty": 50,
+        "baseQty": 50,
+        "allocations": [
+          {
+            "stockId": "SB3",
+            "batchNo": "EH-2407",
+            "mfgDate": "2026-03-12",
+            "expiryDate": "2027-03-12",
+            "qty": 50,
+            "open": 10
+          }
+        ],
+        "consumed": 40,
+        "returned": 0,
+        "wasted": 0
+      }
+    ],
+    "createdBy": "Ganesh Pawar"
+  },
+  {
+    "id": "MIO8AVGX",
+    "no": "MIS-0002",
+    "date": "2026-12-12",
+    "warehouseId": "W3",
+    "costCentreId": "CC2",
+    "issuedTo": "E03",
+    "serviceId": "SV07",
+    "purpose": "Joint treatment + bay marking",
+    "authorisedBy": "Rajesh Patil",
+    "signature": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==",
+    "lines": [
+      {
+        "id": "ILDA4YEC",
+        "itemId": "MI013",
+        "uom": "PCS",
+        "qty": 60,
+        "baseQty": 60,
+        "allocations": [
+          {
+            "stockId": "SB13",
+            "batchNo": "PS-2603",
+            "mfgDate": "2026-03-12",
+            "expiryDate": "2026-12-30",
+            "qty": 60,
+            "open": 20
+          }
+        ],
+        "consumed": 40,
+        "returned": 0,
+        "wasted": 0
+      },
+      {
+        "id": "ILO3LKB8",
+        "itemId": "MI015",
+        "uom": "LTR",
+        "qty": 40,
+        "baseQty": 40,
+        "allocations": [
+          {
+            "stockId": "SB16",
+            "batchNo": "FM-2610",
+            "mfgDate": "2026-10-01",
+            "expiryDate": "2027-10-01",
+            "qty": 40,
+            "open": 35
+          }
+        ],
+        "consumed": 0,
+        "returned": 5,
+        "wasted": 0
+      }
+    ],
+    "createdBy": "Ganesh Pawar"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "id": "X1",
+    "date": "2026-12-04",
+    "empId": "E02",
+    "category": "Travel",
+    "amount": 1850,
+    "costCentreId": "CC1",
+    "description": "Material pickup - tempo hire",
+    "bill": null,
+    "status": "Approved"
+  },
+  {
+    "id": "X2",
+    "date": "2026-12-07",
+    "empId": "E03",
+    "category": "Food & Refreshments",
+    "amount": 2400,
+    "costCentreId": "CC2",
+    "description": "Site labour tea & lunch",
+    "bill": null,
+    "status": "Approved"
+  },
+  {
+    "id": "X3",
+    "date": "2026-12-11",
+    "empId": "E04",
+    "category": "Repair & Maintenance",
+    "amount": 6500,
+    "costCentreId": "CC4",
+    "description": "Hydraulic hose replacement",
+    "bill": null,
+    "status": "Pending"
+  },
+  {
+    "id": "X4",
+    "date": "2026-12-13",
+    "empId": "E02",
+    "category": "Fuel",
+    "amount": 3200,
+    "costCentreId": "CC1",
+    "description": "Diesel for generator",
+    "bill": null,
+    "status": "Pending"
+  },
+  {
+    "id": "X5",
+    "date": "2026-12-15",
+    "empId": "E05",
+    "category": "Tools & Hardware",
+    "amount": 980,
+    "costCentreId": "CC2",
+    "description": "Cable lugs and tapes",
+    "bill": null,
+    "status": "Rejected"
+  },
+  {
+    "id": "X6",
+    "date": "2026-12-16",
+    "empId": "E10",
+    "category": "Travel",
+    "amount": 760,
+    "costCentreId": "CC2",
+    "description": "Auto fare - vendor visit",
+    "bill": null,
+    "status": "Pending"
+  },
+  {
+    "id": "X7",
+    "date": "2026-11-20",
+    "empId": "E02",
+    "category": "Fuel",
+    "amount": 2900,
+    "costCentreId": "CC1",
+    "description": "Diesel for generator",
+    "bill": null,
+    "status": "Approved"
+  },
+  {
+    "id": "X8",
+    "date": "2026-11-27",
+    "empId": "E03",
+    "category": "Food & Refreshments",
+    "amount": 2100,
+    "costCentreId": "CC2",
+    "description": "Labour lunch",
+    "bill": null,
+    "status": "Approved"
+  }
+]

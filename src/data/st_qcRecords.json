@@ -1,0 +1,184 @@
+[
+  {
+    "id": "QC92SO6Q",
+    "no": "QC-0001",
+    "type": "Inward",
+    "date": "2026-12-02",
+    "refDoc": "GRN-0001",
+    "refId": "GRNS5U1O4",
+    "lineId": "GRNS5U1O4-0",
+    "itemId": "MI001",
+    "batchNo": "EP-2412",
+    "stockId": "SBZA4J6M",
+    "warehouseId": "W3",
+    "receivedQty": 800,
+    "acceptedQty": 800,
+    "rejectedQty": 0,
+    "holdQty": 0,
+    "status": "Accepted",
+    "inspector": "Rohit Sawant",
+    "remarks": "Meets TDS",
+    "history": [
+      {
+        "date": "2026-12-03",
+        "accepted": 800,
+        "rejected": 0,
+        "by": "Rohit Sawant"
+      }
+    ]
+  },
+  {
+    "id": "QC4BSRGW",
+    "no": "QC-0002",
+    "type": "Inward",
+    "date": "2026-12-02",
+    "refDoc": "GRN-0001",
+    "refId": "GRNS5U1O4",
+    "lineId": "GRNS5U1O4-1",
+    "itemId": "MI002",
+    "batchNo": "EH-2413",
+    "stockId": "SB3YN1GB",
+    "warehouseId": "W3",
+    "receivedQty": 400,
+    "acceptedQty": 400,
+    "rejectedQty": 0,
+    "holdQty": 0,
+    "status": "Accepted",
+    "inspector": "Rohit Sawant",
+    "remarks": "Meets TDS",
+    "history": [
+      {
+        "date": "2026-12-03",
+        "accepted": 400,
+        "rejected": 0,
+        "by": "Rohit Sawant"
+      }
+    ]
+  },
+  {
+    "id": "QCBFBVPP",
+    "no": "QC-0003",
+    "type": "Inward",
+    "date": "2026-12-05",
+    "refDoc": "GRN-0002",
+    "refId": "GRNG30KCZ",
+    "lineId": "GRNG30KCZ-0",
+    "itemId": "MI003",
+    "batchNo": "PP-2512",
+    "stockId": "SBQRYZJ4",
+    "warehouseId": "W3",
+    "receivedQty": 400,
+    "acceptedQty": 300,
+    "rejectedQty": 100,
+    "holdQty": 0,
+    "status": "Partially Accepted",
+    "inspector": "Rohit Sawant",
+    "remarks": "Moisture content above limit in one drum",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "accepted": 300,
+        "rejected": 100,
+        "by": "Rohit Sawant"
+      }
+    ]
+  },
+  {
+    "id": "QCJZR9CU",
+    "no": "QC-0004",
+    "type": "Inward",
+    "date": "2026-12-10",
+    "refDoc": "GRN-0003",
+    "refId": "GRNQQ91YL",
+    "lineId": "GRNQQ91YL-0",
+    "itemId": "MI009",
+    "batchNo": "ES-2612",
+    "stockId": "SBBT309X",
+    "warehouseId": "W3",
+    "receivedQty": 100,
+    "acceptedQty": 0,
+    "rejectedQty": 0,
+    "holdQty": 100,
+    "status": "Pending",
+    "inspector": "",
+    "remarks": "",
+    "history": []
+  },
+  {
+    "id": "QCU301RX",
+    "no": "QC-0005",
+    "type": "Inward",
+    "date": "2026-12-18",
+    "refDoc": "GRN-0005",
+    "refId": "GRNJIS9CM",
+    "lineId": "GRNJIS9CM-0",
+    "itemId": "MI013",
+    "batchNo": "PS-2612B",
+    "stockId": "SBJR8COI",
+    "warehouseId": "W3",
+    "receivedQty": 120,
+    "acceptedQty": 60,
+    "rejectedQty": 0,
+    "holdQty": 60,
+    "status": "Partial (on hold)",
+    "inspector": "Rohit Sawant",
+    "remarks": "Remaining lot awaiting COA",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "accepted": 60,
+        "rejected": 0,
+        "by": "Rohit Sawant"
+      }
+    ]
+  },
+  {
+    "id": "QC4OGZ6G",
+    "no": "QC-0006",
+    "type": "Return",
+    "date": "2026-12-14",
+    "refDoc": "RET-0001",
+    "refId": "RT3TMM6I",
+    "lineId": "ILEXJU30",
+    "itemId": "MI001",
+    "batchNo": "EP-2406",
+    "stockId": "SBPHVCRX",
+    "warehouseId": "W3",
+    "receivedQty": 20,
+    "acceptedQty": 20,
+    "rejectedQty": 0,
+    "holdQty": 0,
+    "status": "Accepted",
+    "inspector": "Rohit Sawant",
+    "remarks": "Sealed container, within pot life",
+    "history": [
+      {
+        "date": "2026-12-15",
+        "accepted": 20,
+        "rejected": 0,
+        "by": "Rohit Sawant"
+      }
+    ]
+  },
+  {
+    "id": "QC6TRIKB",
+    "no": "QC-0007",
+    "type": "Return",
+    "date": "2026-12-17",
+    "refDoc": "RET-0002",
+    "refId": "RTTNAK91",
+    "lineId": "ILO3LKB8",
+    "itemId": "MI015",
+    "batchNo": "FM-2610",
+    "stockId": "SBV61GOT",
+    "warehouseId": "W3",
+    "receivedQty": 5,
+    "acceptedQty": 0,
+    "rejectedQty": 0,
+    "holdQty": 5,
+    "status": "Pending",
+    "inspector": "",
+    "remarks": "",
+    "history": []
+  }
+]

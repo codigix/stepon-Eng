@@ -1,0 +1,11 @@
+{
+  "name": "StepOn Engineers Pvt. Ltd.",
+  "address": "Plot 42, MIDC Phase II, Chakan, Pune - 410501, Maharashtra",
+  "phone": "+91 20 2712 3456",
+  "email": "hr@steponeng.in",
+  "workStart": "09:00",
+  "lateAfter": "09:30",
+  "stdHours": 8,
+  "otRate": 2,
+  "workingDays": 26
+}
