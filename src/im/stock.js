@@ -32,7 +32,7 @@ export function stockByItem(S) {
     const sum = (b) => r4(S.itemStock.filter((r) => r.itemId === i.id && bucketOf(r) === b).reduce((t, r) => t + r.qty, 0))
     const wh = sum('Warehouse'), q = sum('Quarantine'), rej = sum('Rejected')
     const expired = r4(S.itemStock.filter((r) => r.itemId === i.id && bucketOf(r) === 'Warehouse' && r.expiryDate && r.expiryDate < TODAY).reduce((t, r) => t + r.qty, 0))
-    return { item: i, wh, q, rej, site: onSite(S, i.id), expired, usable: r4(wh - expired), low: i.status === 'Approved' && wh <= i.reorderLevel, value: Math.round(wh * (+i.purchasePrice || 0) / (toBase(S, i, i.purchaseUom || i.baseUom, 1) || 1)) }
+    return { item: i, wh, q, rej, site: onSite(S, i.id), expired, usable: r4(wh - expired), low: i.status === 'Approved' && wh <= i.reorderLevel, value: Math.round(wh * (+i.purchasePrice || 0)) }
   })
 }
 export const whDelta = (e, wh) => (e.to === 'Warehouse' && (!wh || e.whTo === wh) ? e.qty : 0) - (e.from === 'Warehouse' && (!wh || e.whFrom === wh) ? e.qty : 0)

@@ -49,7 +49,7 @@ import st_stockLedger from './data/st_stockLedger.json'
 const expenseCategories = ['Travel', 'Fuel', 'Food & Refreshments', 'Repair & Maintenance', 'Tools & Hardware', 'Labour Payment', 'Miscellaneous']
 const imSeed = { itemTypes: im_itemTypes, categories: im_categories, subcategories: im_subcategories, services: im_services, uoms: im_uoms, brands: im_brands, manufacturers: im_manufacturers, warehouses: im_warehouses, attrDefs: im_attrDefs, mItems: im_items, itemServices: im_itemServices, itemUomConv: im_itemUomConv, itemSuppliers: im_itemSuppliers, itemSpecs: im_itemSpecs, itemDocs: im_itemDocs, itemHistory: im_itemHistory, itemStock: im_itemStock, itemTxns: im_itemTxns, itemSeq: im_itemSeq, audit: im_audit }
 const stSeed = { grns: st_grns, qcRecords: st_qcRecords, matIssues: st_matIssues, matReturns: st_matReturns, consumptions: st_consumptions, wastages: st_wastages, transfers: st_transfers, adjustments: st_adjustments, stockLedger: st_stockLedger }
-const seed = { role: 'Inventory Admin', dept: 'HRM', ...imSeed, ...stSeed, expenseCategories, company, sites, costCentres, employees, attendance, leaves, overtime, holidays, performance, checklist, vendors, expenses, regularisations, lateRequests }
+const seed = { role: 'Inventory Admin', dept: 'Executive', ...imSeed, ...stSeed, expenseCategories, company, sites, costCentres, employees, attendance, leaves, overtime, holidays, performance, checklist, vendors, expenses, regularisations, lateRequests }
 const LS = 'stepon-demo-db-v4'
 const Ctx = createContext(null)
 

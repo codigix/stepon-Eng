@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { Ban, CheckCircle2, FileDown, Upload, Eye, History, Plus, Trash2, Unlock } from 'lucide-react'
 import { Badge, Card, Confirm, DataTable, Field, Modal, PageHead, SelectBox, Tabs, toOpts } from '../../ui'
-import { hasBatch, hasExpiry } from '../../im/logic'
+import { hasBatch, hasExpiry, toBase } from '../../im/logic'
 import { bucketOf, disposeRejected, inspect, postGrn, stockByItem, toggleBlock } from '../../im/stock'
 import { fmtDate, TODAY } from '../../utils'
 import ImportFill from '../../ImportFill'
@@ -67,7 +67,7 @@ export function StockInward() {
             <tbody>{form.lines.map((l, i) => {
               const it = itemOf(S, l.itemId)
               return (<tr key={i}>
-                <td><ItemSelect value={l.itemId} onChange={(v) => setLine(i, { itemId: v, uom: itemOf(S, v)?.purchaseUom || itemOf(S, v)?.baseUom || '', rate: itemOf(S, v)?.purchasePrice || '' })} /></td>
+                <td><ItemSelect value={l.itemId} onChange={(v) => { const it = itemOf(S, v); const u = it?.purchaseUom || it?.baseUom || ''; setLine(i, { itemId: v, uom: u, rate: it ? Math.round((+it.purchasePrice || 0) * (toBase(S, it, u, 1) || 1) * 100) / 100 : '' }) }} /></td>
                 <td><input className="input" type="number" style={{ width: 80 }} value={l.qty} onChange={(e) => setLine(i, { qty: e.target.value })} /></td>
                 <td style={{ minWidth: 100 }}><SelectBox value={l.uom} noun="UOM" onChange={(v) => setLine(i, { uom: v })} options={toOpts(uomsOf(S, it))} /></td>
                 <td><input className="input" style={{ width: 100 }} disabled={it && !hasBatch(it)} value={l.batchNo} onChange={(e) => setLine(i, { batchNo: e.target.value })} /></td>

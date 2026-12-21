@@ -202,7 +202,7 @@ export default function ItemForm() {
         {em.suppliers && (attempted || touched.suppliers) && <div style={{ color: 'var(--bad)', fontSize: 12, marginTop: 4 }}>{em.suppliers}</div>}
         <button className="btn sm" style={{ margin: '8px 0 18px' }} onClick={() => setB((x) => ({ ...x, suppliers: [...x.suppliers, { vendorId: '', preferred: !x.suppliers.length, price: x.purchasePrice, moq: x.moq, leadDays: x.leadDays, lastPrice: 0, ref: '' }] }))}><Plus size={13} /> Add supplier</button>
         <div className="form-grid">
-          {fd('purchasePrice', 'Purchase Price', num('purchasePrice'))}
+          {fd('purchasePrice', 'Purchase Price (per base UOM)', num('purchasePrice'))}
           {fd('currency', 'Currency', sel('currency', toOpts(['INR', 'USD', 'EUR', 'AED']), { noun: 'currency' }))}
           {fd('moq', 'Minimum Order Quantity', num('moq'))}
           {fd('leadDays', 'Standard Lead Time (Days)', num('leadDays'))}

@@ -12,6 +12,8 @@ import { Logo } from './Logo'
 import { Modal } from './ui'
 
 const nav = [
+  ['Overview', [['/', 'Executive Dashboard', LayoutDashboard]], 'Executive'],
+  ['Quick access', [['/payroll', 'Salary & Payslips', Wallet], ['/performance', 'Weekly Performance', TrendingUp], ['/expenses', 'Onsite Expenses', Receipt], ['/stock/overview', 'Stock Overview', Boxes], ['/stock/inspection', 'Quality Inspection', ClipboardCheck]], 'Executive'],
   ['Overview', [['/', 'HRM Dashboard', LayoutDashboard]], 'HRM'],
   ['Overview', [['/', 'Inventory Dashboard', LayoutDashboard]], 'Inventory'],
   ['Attendance & Salary', [
@@ -59,7 +61,7 @@ export default function Layout() {
   const [appOpen, setAppOpen] = useState(false)
   const loc = useLocation()
   const navigate = useNavigate()
-  const routeDept = /^\/(im|stock)/.test(loc.pathname) ? 'Inventory' : loc.pathname === '/' ? null : 'HRM'
+  const routeDept = /^\/(im|stock)/.test(loc.pathname) ? 'Inventory' : loc.pathname === '/' ? null : loc.pathname === '/payroll' || loc.pathname === '/performance' || loc.pathname === '/expenses' ? S.dept === 'Executive' ? 'Executive' : 'HRM' : 'HRM'
   const dept = routeDept || S.dept || 'HRM'
   useEffect(() => { if (routeDept && S.dept !== routeDept) set('dept', routeDept) /* eslint-disable-next-line */ }, [routeDept])
   const pickDept = (d) => { set('dept', d); navigate('/') }
@@ -70,7 +72,7 @@ export default function Layout() {
     <div className="shell">
       <aside className={`sidebar ${open ? 'open' : ''}`} onClick={() => setOpen(false)}>
         <div className="brand">
-          <div><Logo h={34} /><small style={{ display: 'block', marginTop: 3 }}>{dept === 'HRM' ? 'HRM & Payroll' : 'Inventory & Stores'}</small></div>
+          <div><Logo h={34} /><small style={{ display: 'block', marginTop: 3 }}>{dept === 'HRM' ? 'HRM & Payroll' : dept === 'Executive' ? 'Owner view' : 'Inventory & Stores'}</small></div>
         </div>
         <nav className="nav">
           {nav.filter((n) => n[2] === dept).map(([g, links]) => (
@@ -96,7 +98,7 @@ export default function Layout() {
       <div className="main">
         <header className="topbar">
           <button className="icon-btn menu-btn" onClick={() => setOpen(!open)}><Menu size={18} /></button>
-          <div className="dept-switch">{[['HRM', Users], ['Inventory', Boxes]].map(([d, Ic]) => <button key={d} className={dept === d ? 'on' : ''} onClick={() => pickDept(d)}><Ic size={15} /> {d === 'HRM' ? 'HRM' : 'Inventory'}</button>)}</div>
+          <div className="dept-switch">{[['Executive', Gauge], ['HRM', Users], ['Inventory', Boxes]].map(([d, Ic]) => <button key={d} className={dept === d ? 'on' : ''} onClick={() => pickDept(d)}><Ic size={15} /> {d}</button>)}</div>
           <div className="spacer" />
           <div className="search"><Search size={15} /><input placeholder="Search employees, items, bills…" /></div>
           {!inst.installed && <button className="btn sm primary" onClick={() => setAppOpen(true)} title="Mobile attendance app"><Download size={14} /> <span className="tb-lbl">Get app</span></button>}

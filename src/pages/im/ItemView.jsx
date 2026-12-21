@@ -83,7 +83,7 @@ export default function ItemView() {
           <Card title="Supplier mapping" pad={false}><div className="tbl-wrap"><table><thead><tr><th>Supplier</th><th>Preferred</th><th className="num">Price</th><th className="num">MOQ</th><th className="num">Lead time</th><th className="num">Last price</th></tr></thead>
             <tbody>{b.suppliers.map((s) => <tr key={s.id}><td><b>{vendorName(s.vendorId)}</b></td><td>{s.preferred ? <Badge t="ok">Preferred</Badge> : '—'}</td><td className="num">{inr(s.price)}</td><td className="num">{s.moq}</td><td className="num">{s.leadDays} d</td><td className="num">{inr(s.lastPrice)}</td></tr>)}
               {!b.suppliers.length && <tr><td colSpan={6} className="empty">No suppliers mapped</td></tr>}</tbody></table>
-            <div style={{ padding: 16 }}><KV rows={[['Purchase price', `${inr(b.purchasePrice)} ${b.currency}`], ['Tolerance', `${b.tolerance}%`], ['Notes', b.purchaseNotes]]} /></div></div></Card>) : <Denied what="supplier details" />)}
+            <div style={{ padding: 16 }}><KV rows={[['Purchase price (per base UOM)', `${inr(b.purchasePrice)} ${b.currency} / ${b.baseUom}`], ['Tolerance', `${b.tolerance}%`], ['Notes', b.purchaseNotes]]} /></div></div></Card>) : <Denied what="supplier details" />)}
         {tab === 'Technical Specs' && (
           <Card title="Technical specifications" sub="Configurable attributes stored separately from the item">
             {S.attrDefs.filter((a) => b.specs[a.id] != null).length === 0 ? <div className="empty">No specifications recorded</div> :

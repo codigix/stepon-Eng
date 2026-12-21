@@ -22,16 +22,16 @@ const mods = {
 const { roleNames } = await vite.ssrLoadModule('/src/im/perm.js')
 
 const routes = [
-  ['/', 'Dashboard'], ['/im', 'ImDashboard'], ['/im/items', 'ItemList'], ['/im/items/new', 'ItemForm'], ['/im/items/MI001', 'ItemView'], ['/im/items/MI001/edit', 'ItemForm'], ['/im/items/MI017/edit', 'ItemForm'],
+  ['/', 'Dashboard', 'Executive'], ['/', 'Dashboard', 'HRM'], ['/', 'Dashboard', 'Inventory'], ['/im', 'ImDashboard'], ['/im/items', 'ItemList'], ['/im/items/new', 'ItemForm'], ['/im/items/MI001', 'ItemView'], ['/im/items/MI001/edit', 'ItemForm'], ['/im/items/MI017/edit', 'ItemForm'],
   ['/im/categories', 'ItemCategories'], ['/im/types', 'ItemTypes'], ['/im/services', 'ServiceMaster'], ['/im/uom', 'UomMaster'], ['/im/brands', 'BrandMaster'], ['/im/manufacturers', 'ManufacturerMaster'],
   ['/stock', 'StockFlow'], ['/stock/inward', 'StockInward'], ['/stock/inspection', 'QualityInspection'], ['/stock/overview', 'StockOverview'], ['/stock/batches', 'BatchManagement'], ['/stock/issue', 'MaterialIssue'], ['/stock/return', 'MaterialReturn'], ['/stock/consumption', 'MaterialConsumption'], ['/stock/wastage', 'WastageDamage'], ['/stock/transfer', 'StockTransfer'], ['/stock/adjustment', 'StockAdjustment'], ['/stock/ledger', 'StockLedger'],
   ['/im/suppliers', 'SupplierMapping'], ['/im/specs', 'TechSpecs'], ['/im/documents', 'ItemDocuments'], ['/im/approval', 'ItemApproval'],
 ]
 let fail = 0
 for (const role of roleNames) {
-  for (const [url, name] of routes) {
+  for (const [url, name, deptOv] of routes) {
     const Comp = mods[name]
-    Object.defineProperty(globalThis, 'localStorage', { configurable: true, value: { getItem: () => JSON.stringify({ role, dept: url === '/' && role === roleNames[1] ? 'Inventory' : 'HRM' }), setItem() {}, removeItem() {} } })
+    Object.defineProperty(globalThis, 'localStorage', { configurable: true, value: { getItem: () => JSON.stringify({ role, dept: deptOv || 'HRM' }), setItem() {}, removeItem() {} } })
     const pattern = url.includes('/MI') ? (url.endsWith('/edit') ? '/im/items/:id/edit' : '/im/items/:id') : url
     try {
       const html = renderToString(React.createElement(StoreProvider, null, React.createElement(MemoryRouter, { initialEntries: [url] },
